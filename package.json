@@ -1,0 +1,29 @@
+{
+    "name": "rsplace-launcher-extension",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "build": "tsc -b",
+        "bundle:options": "esbuild --bundle",
+        "bundle": "pnpm bundle:options --outfile=dist/bundled/index.js ./src/index.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "12.30.1",
+            "onFail": "download"
+        }
+    },
+    "packageManager": "pnpm@12.30.1",
+    "type": "module",
+    "devDependencies": {
+        "cpy-cli": "7.0.0",
+        "esbuild": "0.28.2",
+        "typescript": "7.1.2"
+    }
+}
