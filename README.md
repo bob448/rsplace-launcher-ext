@@ -15,8 +15,7 @@ If there's an error, the extension also gives you an extra back button to return
 Since this extension is not yet on the chrome web store, you will have to use an alternative installation method:
 
 - Go to chrome extensions and enable developer mode.
-- Drag and drop the extension `.crx` to install it.
-- Or if you have an unpacked file, (from building it yourself) just click on `Load unpacked` and select the unpacked extension directory.
+- Click on `Load unpacked` and select the extension directory.
 
 ## Building/Bundling:
 
