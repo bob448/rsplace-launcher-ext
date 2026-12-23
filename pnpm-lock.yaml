@@ -185,6 +185,9 @@ importers:
 
   .:
     devDependencies:
+      chrome-types:
+        specifier: 0.1.471
+        version: 0.1.471
       cpy-cli:
         specifier: 7.0.0
         version: 7.0.0
@@ -499,6 +502,9 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
+  chrome-types@0.1.471:
+    resolution: {integrity: sha512-AyQ9DCKk4rdNB3bcwfBlLxGK4FRUJlgTnMHtSKk/UR5z46urn4w9knCnZGD7snMeI9ZqwoYK+M02i/BOi16+ig==}
+
   copy-file@11.1.0:
     resolution: {integrity: sha512-X8XDzyvYaA6msMyAM575CUoygY5b44QzLcGRKsK3MFmXcOvQa518dNPLsKYwkYsn72g3EiW+LE0ytd/FlqWmyw==}
     engines: {node: '>=18'}
@@ -782,6 +788,8 @@ snapshots:
   braces@3.0.3:
     dependencies:
       fill-range: 7.1.1
+
+  chrome-types@0.1.471: {}
 
   copy-file@11.1.0:
     dependencies:
