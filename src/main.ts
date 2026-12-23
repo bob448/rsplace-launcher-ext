@@ -1,7 +1,17 @@
+import { setErrorMessage } from "./error.js";
 import { getRsplaceUrl } from "./rsplaceUrl.js";
 
 export async function main() {
-    const rsplaceLauncherUrl = await getRsplaceUrl();
+    let rsplaceLauncherUrl: string;
+
+    try {
+        rsplaceLauncherUrl = await getRsplaceUrl();
+    } catch (err) {
+        setErrorMessage(
+            `Error while getting the url of the RSPlace Launcher website: "${err}"`,
+        );
+        return;
+    }
 
     const [tab] = await chrome.tabs.query({
         active: true,

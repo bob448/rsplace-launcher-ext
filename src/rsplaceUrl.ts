@@ -8,7 +8,7 @@ export async function getRsplaceUrl(): Promise<string> {
         throw new Error(
             `Response was not ok: \
 Status ${response.status}, \
-Status Text: ${response.statusText}`,
+Status Text: "${response.statusText}"`,
         );
 
     return await response.text();
